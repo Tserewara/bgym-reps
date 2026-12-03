@@ -12,14 +12,14 @@ closing_questions = [
 
 [reps.2]
 closing_questions = [
-    "What does the text `19.90` become if it passes through a `float64` on its way to an integer, and which orders in the file show it?",
+    "If a price passes through a `float64` on its way to cents, what can `19.90` become? Try it, and say what that means for code that handles money.",
     "Line 8 has a comma inside quotes. What would splitting each line on commas have done to it?",
     "What does your program do if `seed/orders.csv` isn't there, and where in the code did you decide that?",
 ]
 
 [reps.3]
 closing_questions = [
-    "`loadConfig` has two variables called `err`. Which one does the last line return, and when was it ever assigned?",
+    "`loadConfig` declares `err` three times. Which one does the last line return, and when was it ever assigned?",
     "`go vet` passes on the shipped file. What do you look for in a review to catch this, since the compiler won't?",
 ]
 
@@ -44,7 +44,7 @@ closing_questions = [
 [reps.7]
 closing_questions = [
     "A slice passed to a function is a copy of something. Of what, exactly, and what does it still share with the caller's slice?",
-    "What did you do to get a slice you were free to sort?",
+    "If you sorted, what exactly did you sort, and how did you make sure it wasn't the caller's slice? If you didn't sort, how did you pick the three?",
 ]
 
 [reps.8]

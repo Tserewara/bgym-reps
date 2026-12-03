@@ -2,7 +2,7 @@
 
 `reps/05/main.go` gives Ana 10% off every order she placed, then prints the orders with their unit prices. Read it first, then run it: `go run ./reps/05`.
 
-Fix `applyDiscount` so the discount reaches the orders.
+Fix `applyDiscount`.
 
 Expected, once it's right:
 
