@@ -27,7 +27,7 @@ The file is `go.mod`. `go help mod` lists the command that writes it. Run it at 
 - `go version` names `go1.27` (followed by the patch number and your platform).
 - `go run ./reps/03` runs, and the first line it prints is `port=9000 timeout=5s`.
 
-Reps 06, 07 and 09 call functions you haven't written yet, so they don't compile until you write them, and neither does `go build ./...`. Run one rep at a time.
+Reps 02, 04, 06, 07 and 09 don't compile until you've written them (02 and 04 start with nothing but their package line), and neither does `go build ./...`. Run one rep at a time.
 
 ## Doing a rep
 
