@@ -1,6 +1,13 @@
 # 04 · A column of names
 
-A receipt prints the customer's name in a column 10 characters wide, between two `|`. A name longer than that keeps its first 7 characters and ends in `...`. Write `reps/04/main.go` so it prints the column for the names in that file, one per line.
+A receipt prints the customer's name in a column 10 characters wide, between two `|`. A name longer than that keeps its first 7 characters and ends in `...`. `reps/04/main.go` has nothing in it yet but its package line. Write a program that prints the column for these four names, one per line, in this order:
+
+```
+Ana
+José Silva
+Conceição Ramos
+Bartholomew Smith
+```
 
 Characters here are what a person reading the receipt would count: `José` has four. Every accented letter in these names is stored as a single character, so the standard library is all you need.
 
