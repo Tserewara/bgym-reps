@@ -1,0 +1,67 @@
+[rep_set]
+slug = "go-values-and-errors"
+
+# Asked on the bench after the rep, never before it (backendgym DECISIONS §39,
+# amended). No est_minutes yet: they are measured by doing the reps, and
+# nobody has.
+[reps.1]
+closing_questions = [
+    "What order does `range` give you over a map, and why would a language choose that on purpose?",
+    "Reading a key that isn't in a map didn't fail. What did it return, and how do you tell a missing key from a key whose value is 0?",
+]
+
+[reps.2]
+closing_questions = [
+    "What does the text `19.90` become if it passes through a `float64` on its way to an integer, and which orders in the file show it?",
+    "Line 8 has a comma inside quotes. What would splitting each line on commas have done to it?",
+    "What does your program do if `seed/orders.csv` isn't there, and where in the code did you decide that?",
+]
+
+[reps.3]
+closing_questions = [
+    "`loadConfig` has two variables called `err`. Which one does the last line return, and when was it ever assigned?",
+    "`go vet` passes on the shipped file. What do you look for in a review to catch this, since the compiler won't?",
+]
+
+[reps.4]
+closing_questions = [
+    "What does `len` return for `José Silva`, and what is it counting?",
+    "What does `s[:7]` give you from a string, and how can it leave half a character behind?",
+]
+
+[reps.5]
+closing_questions = [
+    "Inside the shipped loop, what is `o`, and what happened to the change made to it?",
+    "Name two ways to make the change reach the slice, and say which one you'd rather read in a pull request.",
+]
+
+[reps.6]
+closing_questions = [
+    "Each method takes the cart as `Cart` or as `*Cart`. Which did you choose for `Add`, and what would the other choice have done to `main`'s cart?",
+    "How does `Remove` take one item out of the middle of a slice, and what happens to the items after it?",
+]
+
+[reps.7]
+closing_questions = [
+    "A slice passed to a function is a copy of something. Of what, exactly, and what does it still share with the caller's slice?",
+    "What did you do to get a slice you were free to sort?",
+]
+
+[reps.8]
+closing_questions = [
+    "Ana's slice changed after `withRole` had returned it to her. Which call changed it, and through what?",
+    "Print `len(base)` and `cap(base)` right after `defaultRoles`. What do those two numbers have to do with the bug?",
+    "Would the bug still show if the defaults were four roles instead of three? Try it, and say why.",
+]
+
+[reps.9]
+closing_questions = [
+    "What does `%w` keep in an error that `%v` throws away, and how does `statusFor` get it back out?",
+    "Why does `err == ErrNotFound` stop being true once the message says which order it was?",
+]
+
+[reps.10]
+closing_questions = [
+    "Three errors printed as `<nil>` and still weren't equal to `nil`. What does an interface value hold, and which part of it was nil?",
+    "What rule will you apply the next time a function returns `error` and builds it in a typed variable first?",
+]

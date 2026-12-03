@@ -1,0 +1,7 @@
+# Catalogue metadata the bench reads when publishing this set.
+stack = ["go"]
+level = "warmup"
+blurb = "Small Go programs where the obvious code runs and is wrong: copies that don't stick, slices that share an array, strings that aren't characters, errors that forget what they were."
+position = 1
+# The template a learner generates their copy from (scripts/sync_starter.py).
+starter_repo = "Tserewara/reps-go-values-and-errors"
