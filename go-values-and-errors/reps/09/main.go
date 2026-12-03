@@ -15,9 +15,9 @@ type Order struct {
 }
 
 var orders = []Order{
-	{1001, "Ana", "keyboard", 1, 4990},
-	{1002, "José", "mouse", 2, 1990},
-	{1007, "Carla", "keyboard", 1, 4990},
+	{1001, "Alice", "keyboard", 1, 4990},
+	{1002, "Omar", "mouse", 2, 1990},
+	{1007, "Chloe", "keyboard", 1, 4990},
 }
 
 // ErrNotFound means the order does not exist.

@@ -19,9 +19,9 @@ func withRole(base []string, role string) []string {
 func main() {
 	base := defaultRoles()
 
-	ana := withRole(base, "admin")
-	bruno := withRole(base, "viewer")
+	alice := withRole(base, "admin")
+	ben := withRole(base, "viewer")
 
-	fmt.Println("ana:  ", ana)
-	fmt.Println("bruno:", bruno)
+	fmt.Println("alice:", alice)
+	fmt.Println("ben:  ", ben)
 }
