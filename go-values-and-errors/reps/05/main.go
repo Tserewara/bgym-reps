@@ -12,11 +12,11 @@ type Order struct {
 }
 
 var orders = []Order{
-	{1001, "Ana", "keyboard", 1, 4990},
-	{1002, "José", "mouse", 2, 1990},
-	{1003, "Ana", "cable", 3, 435},
+	{1001, "Alice", "keyboard", 1, 4990},
+	{1002, "Omar", "mouse", 2, 1990},
+	{1003, "Alice", "cable", 3, 435},
 	{1004, "Zoë", "monitor", 1, 89900},
-	{1008, "Ana", "mouse", 1, 1990},
+	{1008, "Alice", "mouse", 1, 1990},
 }
 
 // applyDiscount takes pct percent off the unit price of every order placed
@@ -30,7 +30,7 @@ func applyDiscount(orders []Order, customer string, pct int) {
 }
 
 func main() {
-	applyDiscount(orders, "Ana", 10)
+	applyDiscount(orders, "Alice", 10)
 	for _, o := range orders {
 		fmt.Printf("%d %-5s %-9s %d.%02d\n", o.ID, o.Customer, o.Item, o.UnitCents/100, o.UnitCents%100)
 	}

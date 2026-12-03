@@ -10,14 +10,14 @@ type Order struct {
 }
 
 var orders = []Order{
-	{1001, "Ana", "keyboard", 1, 4990},
-	{1002, "José", "mouse", 2, 1990},
-	{1003, "Ana", "cable", 3, 435},
+	{1001, "Alice", "keyboard", 1, 4990},
+	{1002, "Omar", "mouse", 2, 1990},
+	{1003, "Alice", "cable", 3, 435},
 	{1004, "Zoë", "monitor", 1, 89900},
-	{1005, "Bruno", "mouse", 0, 1990},
-	{1006, "José", "headset", 1, 7990},
-	{1007, "Carla", "keyboard", 1, 4990},
-	{1008, "Ana", "mouse", 1, 1990},
+	{1005, "Ben", "mouse", 0, 1990},
+	{1006, "Omar", "headset", 1, 7990},
+	{1007, "Chloe", "keyboard", 1, 4990},
+	{1008, "Alice", "mouse", 1, 1990},
 }
 
 func main() {

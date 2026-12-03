@@ -25,7 +25,7 @@ closing_questions = [
 
 [reps.4]
 closing_questions = [
-    "What does `len` return for `José Silva`, and what is it counting?",
+    "What does `len` return for `Zoë Dupont`, and what is it counting?",
     "What does `s[:7]` give you from a string, and how can it leave half a character behind?",
 ]
 
@@ -49,7 +49,7 @@ closing_questions = [
 
 [reps.8]
 closing_questions = [
-    "Ana's slice changed after `withRole` had returned it to her. Which call changed it, and through what?",
+    "Alice's slice changed after `withRole` had returned it to her. Which call changed it, and through what?",
     "Print `len(base)` and `cap(base)` right after `defaultRoles`. What do those two numbers have to do with the bug?",
     "Would the bug still show if the defaults were four roles instead of three? Try it, and say why.",
 ]

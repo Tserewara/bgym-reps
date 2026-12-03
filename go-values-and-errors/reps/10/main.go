@@ -34,10 +34,10 @@ func validate(o Order) error {
 }
 
 var incoming = []Order{
-	{1011, "Ana", "keyboard", 1, 4990},
-	{1012, "Bruno", "mouse", 1, 0},
-	{1013, "Carla", "cable", 2, 435},
-	{1014, "Davi", "webcam", 1, 12900},
+	{1011, "Alice", "keyboard", 1, 4990},
+	{1012, "Ben", "mouse", 1, 0},
+	{1013, "Chloe", "cable", 2, 435},
+	{1014, "David", "webcam", 1, 12900},
 }
 
 func main() {
