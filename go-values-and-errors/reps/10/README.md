@@ -1,6 +1,6 @@
 # 10 · Saved or rejected
 
-`reps/10/main.go` validates four incoming orders before they are saved. One of them has a unit price of 0 and is rejected; the other three are saved. Read it first, then run it: `go run ./reps/10`.
+`reps/10/main.go` validates four incoming orders before they are saved. One of them has a unit price of 0 and should be rejected; the other three should be saved. Read it first, then run it: `go run ./reps/10`.
 
 Fix `validate`.
 

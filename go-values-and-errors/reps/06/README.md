@@ -1,6 +1,6 @@
 # 06 · A cart that keeps its items
 
-`reps/06/main.go` uses a `Cart` that doesn't exist yet. Write it in a new file, `reps/06/cart.go`:
+`reps/06/main.go` uses a `Cart` that doesn't exist yet. Write it in a new file, `reps/06/cart.go`, in the same package as `main.go`. `main` declares its cart with `var c Cart`, so an empty `Cart` has to work as it is.
 
 - `Add(name string, cents int)` puts one item in.
 - `Remove(name string)` takes out one item with that name, the first one added.
